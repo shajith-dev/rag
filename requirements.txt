@@ -1,0 +1,9 @@
+langchain
+langchain-ollama
+langchain-postgres
+langchain-community
+psycopg[binary]
+beautifulsoup4
+python-dotenv
+flashrank
+rank_bm25
